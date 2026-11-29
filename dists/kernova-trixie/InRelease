@@ -5,28 +5,28 @@ Origin: KERNOVA
 Label: KERNOVA
 Suite: kernova-trixie
 Codename: kernova-trixie
-Date: Sun, 29 Nov 2026 10:35:36 UTC
-Valid-Until: Sun, 13 Dec 2026 10:35:36 UTC
+Date: Sun, 29 Nov 2026 10:55:49 UTC
+Valid-Until: Sun, 13 Dec 2026 10:55:49 UTC
 Architectures: amd64
 Components: main
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
 MD5Sum:
- a4ac0d92437f54d6a5ad742d50457d3c 6690 main/binary-amd64/Packages
- 07af26bd1a7599cf6905ea0fd15caf54 2628 main/binary-amd64/Packages.gz
+ e7117eed59bf1fc43ce35240539a3c57 6743 main/binary-amd64/Packages
+ dfd4e1975d514ea933e01a2d65ce5d53 2664 main/binary-amd64/Packages.gz
  207d1866914fe8a16082034ce9407dce 135 main/binary-amd64/Release
 SHA1:
- f0a5da0accceac838f4f630eaa7c7afd3ba6a802 6690 main/binary-amd64/Packages
- 038e11be4b0be7481ac8002efdd9486f711dd05f 2628 main/binary-amd64/Packages.gz
+ 8a7c5db2135471d6c62deac73ed4c3af5a7a4c01 6743 main/binary-amd64/Packages
+ 967e952d7cd27f4f5280a7493cffe8e234041ecf 2664 main/binary-amd64/Packages.gz
  88136ecd0c1a15b9a5d5b624b05ba07a1a56f80e 135 main/binary-amd64/Release
 SHA256:
- fc2d17ef040762f76f23f9aafd46e4749f06d85bd2858a7747944dd8febc6a9f 6690 main/binary-amd64/Packages
- 9c278896548ef50d21e18b3a484fa38e31f14a2763b5251e61ff2de8daab4294 2628 main/binary-amd64/Packages.gz
+ 786964dd616493a5353d531b84ca63eb432cd88aeeedb7b70b5678baa73023cd 6743 main/binary-amd64/Packages
+ eff7f2ebf7e049f7f1e0b0b702b3f3ec329d2d8aaf880cf1e5f5e14498d06e0d 2664 main/binary-amd64/Packages.gz
  3742d242491e71a4f0bb8990026380f7370137922e09a6a846909a818d2879e4 135 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRpaKljYA07pJJoppCIqvLhmyko0gUCawv/+AAKCRCIqvLhmyko
-0hf0AQD5eeNw9j9Clc11vD6D0DhrTEg6CcP6a3IY6M/eADF6xgEA+8DYqvsY1wPd
-SrI0cl4cLP9hFSletZlxRAdogBg75gs=
-=OoY8
+iHUEARYKAB0WIQRpaKljYA07pJJoppCIqvLhmyko0gUCawwEtQAKCRCIqvLhmyko
+0okeAQDJ1ixG3/b8Gq4wHRFPK2BWpljgF0BmWATlqAZZ7CvuhgD9Gt797ZoVx2FG
+f0n2y/jsvKVOjyxqp1oenwJaSIC8zgI=
+=hHH6
 -----END PGP SIGNATURE-----
