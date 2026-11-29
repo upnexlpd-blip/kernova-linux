@@ -1,17 +1,17 @@
 Package: kernova-ai
 Source: kernova-components
-Version: 0.1.32
+Version: 0.1.33
 Architecture: all
 Maintainer: KERNOVA OS contributors <maintainers@kernova.invalid>
 Installed-Size: 282
 Depends: python3:any, python3-pyside6.qtwidgets, qt6-svg-plugins, ca-certificates, kernova-performance (>= 0.1.19)
 Priority: optional
 Section: kde
-Filename: pool/main/k/kernova-components/kernova-ai_0.1.32_all.deb
-Size: 64016
-SHA256: 678a00e4800bbadf4c2d6574c5fe1c0123c4351e37f2dd38f5c94af27ae7a13d
-SHA1: adc87bd54f8152a196db8ce0a473569a651483fa
-MD5sum: 5ca6f836dd339a41f829c45859398283
+Filename: pool/main/k/kernova-components/kernova-ai_0.1.33_all.deb
+Size: 64104
+SHA256: bc1b4bdab771a58bdee6f37449abdd64ef1cbec877623e46073a9e9ab3db9aac
+SHA1: 0a3031ed7793460801a9961a5961267e5507db31
+MD5sum: 002b4c019191f88547d653295f9b2cfa
 Description: local desktop chat and assistants for KERNOVA
  Chat with models managed by a local Ollama service. Inspect system
  diagnostics and review suggested project edits before applying changes.
@@ -19,62 +19,62 @@ Description: local desktop chat and assistants for KERNOVA
 
 Package: kernova-branding
 Source: kernova-components
-Version: 0.1.32
+Version: 0.1.33
 Architecture: all
 Maintainer: KERNOVA OS contributors <maintainers@kernova.invalid>
-Installed-Size: 22025
-Depends: hicolor-icon-theme, breeze, kf6-breeze-icon-theme, plasma-workspace-data
+Installed-Size: 25706
+Depends: python3-gi, gir1.2-gtk-3.0, hicolor-icon-theme, breeze, kf6-breeze-icon-theme, plasma-workspace-data
 Priority: optional
 Section: kde
-Filename: pool/main/k/kernova-components/kernova-branding_0.1.32_all.deb
-Size: 22194812
-SHA256: 4d15145bc03d2c56d695b05786cff4aaa1b84972e4ea1686e6e43cf199c2201f
-SHA1: 9fdd7531942679b75fbc51016b58ea5002f25dc3
-MD5sum: a1245c7db2d05cbf9c65016723cfd9af
+Filename: pool/main/k/kernova-components/kernova-branding_0.1.33_all.deb
+Size: 25826972
+SHA256: cb27d206f070a2d85f86902357ea14aac8492e7717cdd5c8eae9366e4cc0bc58
+SHA1: 781c63d5a135031675848f45ed8721e233fceba1
+MD5sum: 303781dc8831f38f6daf66183837f470
 Description: KERNOVA identity, Plasma color scheme and Parallax wallpaper
  Installs the KERNOVA product information, original mark and wallpaper, and
  the Night global theme for Plasma 6. The theme uses KDE's Breeze controls.
 
 Package: kernova-default-settings
 Source: kernova-components
-Version: 0.1.32
+Version: 0.1.33
 Architecture: all
 Maintainer: KERNOVA OS contributors <maintainers@kernova.invalid>
 Installed-Size: 44
-Depends: python3, kernova-branding (= 0.1.32)
+Depends: python3, kernova-branding (= 0.1.33)
 Priority: optional
 Section: kde
-Filename: pool/main/k/kernova-components/kernova-default-settings_0.1.32_all.deb
-Size: 11920
-SHA256: 3cbd805f6babd0eb0df7cecd64670da9214d1fa90d70a2ab97d7e24feee4a4fe
-SHA1: f23e46f15206fd3bddaf31992f26d0cd8c8a750b
-MD5sum: 38a1ceb97a17086aab4ba8b82c8845d1
+Filename: pool/main/k/kernova-components/kernova-default-settings_0.1.33_all.deb
+Size: 11984
+SHA256: 68749a137c429d2e4e9759f816a6486fdf7ccea266186acd61f18c6a7e521fdd
+SHA1: 0e469a8f0ce43c4a174d7d27e9518e7570f72a5b
+MD5sum: afe42a99164940f197de2450c0f67d7e
 Description: initial desktop settings for new KERNOVA accounts
  Seeds the global theme and file associations when an account is created.
  Includes a read-only diagnostic command for checking a running session.
 
 Package: kernova-desktop
 Source: kernova-components
-Version: 0.1.32
+Version: 0.1.33
 Architecture: all
 Maintainer: KERNOVA OS contributors <maintainers@kernova.invalid>
 Installed-Size: 2089
-Depends: kernova-window-tools (= 0.1.32), kernova-ai (= 0.1.32), plasma-desktop, plasma-workspace, kwin-wayland, xwayland, sddm, sddm-theme-breeze, xserver-xorg, qt6-wayland, breeze, fonts-noto-core, systemsettings, kde-cli-tools, kinfocenter, kscreen, kde-config-screenlocker, libgl1-mesa-dri, polkit-kde-agent-1, xdg-desktop-portal-kde, xdg-user-dirs, xdg-utils, powerdevil, upower, udisks2, network-manager, wpasupplicant, plasma-nm, bluez, bluedevil, pipewire-audio, plasma-pa, plasma-discover, plasma-discover-backend-flatpak, flatpak, python3, python3-gi, python3-pyside6.qtwidgets, gir1.2-flatpak-1.0, packagekit, pciutils, curl, gpg, gir1.2-gtk-3.0, python3-libtorrent, steam-devices, kde-config-flatpak, baloo6, kio-extras, kaccounts-integration, kaccounts-providers, signon-ui-qt, signon-ui-service, gnome-weather, librsvg2-common, gir1.2-geoclue-2.0, gir1.2-gweather-4.0, gir1.2-gtk-4.0, firefox-esr, dolphin, konsole, kate, ark, okular, gwenview, kde-spectacle, plasma-systemmonitor, vlc
-Recommends: kernova-branding (= 0.1.32), kernova-default-settings (= 0.1.32), kernova-welcome (= 0.1.32)
+Depends: kernova-window-tools (= 0.1.33), kernova-ai (= 0.1.33), plasma-desktop, plasma-workspace, kwin-wayland, xwayland, sddm, sddm-theme-breeze, xserver-xorg, qt6-wayland, breeze, fonts-noto-core, systemsettings, kde-cli-tools, kinfocenter, kscreen, kde-config-screenlocker, libgl1-mesa-dri, polkit-kde-agent-1, xdg-desktop-portal-kde, xdg-user-dirs, xdg-utils, powerdevil, upower, udisks2, network-manager, wpasupplicant, plasma-nm, bluez, bluedevil, pipewire-audio, plasma-pa, plasma-discover, plasma-discover-backend-flatpak, flatpak, python3, python3-gi, python3-pyside6.qtwidgets, gir1.2-flatpak-1.0, packagekit, pciutils, curl, gpg, gir1.2-gtk-3.0, python3-libtorrent, steam-devices, kde-config-flatpak, baloo6, kio-extras, kaccounts-integration, kaccounts-providers, signon-ui-qt, signon-ui-service, gnome-weather, librsvg2-common, gir1.2-geoclue-2.0, gir1.2-gweather-4.0, gir1.2-gtk-4.0, firefox-esr, dolphin, konsole, kate, ark, okular, gwenview, kde-spectacle, plasma-systemmonitor, vlc
+Recommends: kernova-branding (= 0.1.33), kernova-default-settings (= 0.1.33), kernova-welcome (= 0.1.33)
 Priority: optional
 Section: metapackages
-Filename: pool/main/k/kernova-components/kernova-desktop_0.1.32_all.deb
-Size: 1687036
-SHA256: c0d0fe5d264a3a6d42c993e9c470b09bb0105235131e552bb29a79b725fa94cb
-SHA1: 845355080dce26aec97eb3efbff4beca2203f039
-MD5sum: 7927815f0181b71625193f21dddd7ebc
+Filename: pool/main/k/kernova-components/kernova-desktop_0.1.33_all.deb
+Size: 1687080
+SHA256: f566bc45ba0c33874f43587f1aea1e77eeed2bf17ca07c46dbad27e006883775
+SHA1: d4fc56f773e111d3a5e61e2d352d8e43710bea7d
+MD5sum: 8f670653716dd739e2f976f18b9332a5
 Description: KDE Plasma desktop and everyday applications for KERNOVA
  Keeps the Wayland session, display manager, device integration and everyday
  applications installed independently of the optional KERNOVA appearance.
 
 Package: kernova-performance
 Source: kernova-components
-Version: 0.1.32
+Version: 0.1.33
 Architecture: all
 Maintainer: KERNOVA OS contributors <maintainers@kernova.invalid>
 Installed-Size: 98
@@ -82,11 +82,11 @@ Depends: python3, python3-pyside6.qtwidgets, apt, adduser, python3-dbus, python3
 Suggests: power-profiles-daemon, plasma-discover
 Priority: optional
 Section: kde
-Filename: pool/main/k/kernova-components/kernova-performance_0.1.32_all.deb
-Size: 24360
-SHA256: 4afb62ca01bf65a6e5b4eaeeca19bbf641d9f40d01144e908fe4a5125d0acf6f
-SHA1: 76e8bc986c55d9704f0ef982f50d22f0fc0b5d22
-MD5sum: 6a4148c4d6a6457692cf64bab6406cfe
+Filename: pool/main/k/kernova-components/kernova-performance_0.1.33_all.deb
+Size: 24428
+SHA256: c9ab8b0bad55f6f6db3fa747dae1ac4fdf4307b697a419f42a1b42191fdd67d8
+SHA1: a8399019333417c01a3dbaa76db8f7058545022a
+MD5sum: 45cc8f02851f4901627b8783733d48f6
 Description: Smart Performance Center and system updates for KERNOVA
  Launch a workload with Gaming, Coding, Battery Saver or Maximum Performance
  scheduling. Supported hardware power profiles last for the workload lifetime.
@@ -95,36 +95,36 @@ Description: Smart Performance Center and system updates for KERNOVA
 
 Package: kernova-welcome
 Source: kernova-components
-Version: 0.1.32
+Version: 0.1.33
 Architecture: all
 Maintainer: KERNOVA OS contributors <maintainers@kernova.invalid>
 Installed-Size: 252
-Depends: init-system-helpers (>= 1.52), python3:any, python3-pyside6.qtwidgets, python3-cryptography, qt6-svg-plugins, curl, konsole, kdeconnect, krfb, kernova-performance (= 0.1.32), kernova-branding (= 0.1.32)
+Depends: init-system-helpers (>= 1.52), python3:any, python3-pyside6.qtwidgets, python3-cryptography, qt6-svg-plugins, curl, konsole, kdeconnect, krfb, kernova-performance (= 0.1.33), kernova-branding (= 0.1.33)
 Priority: optional
 Section: kde
-Filename: pool/main/k/kernova-components/kernova-welcome_0.1.32_all.deb
-Size: 81512
-SHA256: db71ae883e4569ade93155a51fb857f31008650c81a0ef653f0d50cd8009f7bd
-SHA1: 30b76c71378a4af1df252a1a91cb76eb274459c6
-MD5sum: bb136c498bdb1d5fe155ecfcf6f12bbc
+Filename: pool/main/k/kernova-components/kernova-welcome_0.1.33_all.deb
+Size: 81904
+SHA256: 3d65aa1c9cfe8be067e13dfcd5a458f1702c81197fd55cb2d4f72740e4971d79
+SHA1: 5ca72f1f2e42d9d4d51828a82a108e96a18fee50
+MD5sum: 9a70efcba25e1dc61a249de221a57879
 Description: offline native introduction and system information for KERNOVA
  Helps desktop users get started, personalize the desktop and find help.
  Uses the ordinary account and the installed system's settings tools.
 
 Package: kernova-window-tools
 Source: kernova-components
-Version: 0.1.32
+Version: 0.1.33
 Architecture: all
 Maintainer: KERNOVA OS contributors <maintainers@kernova.invalid>
 Installed-Size: 66
 Depends: kwin-common (>= 4:6.3), plasma-workspace, python3, python3-dbus, python3-gi, gir1.2-glib-2.0
 Priority: optional
 Section: kde
-Filename: pool/main/k/kernova-components/kernova-window-tools_0.1.32_all.deb
-Size: 19832
-SHA256: ea7db9cbc4bcead029fe919822929dcd3779cdd13de5adb066c91b316342fe19
-SHA1: 28951335f20ecc3a04c243e09c10a8904e4a929b
-MD5sum: f171bf8f50c1cb8211aa1466af4e7496
+Filename: pool/main/k/kernova-components/kernova-window-tools_0.1.33_all.deb
+Size: 19900
+SHA256: 489d452116fc574dfab983cef30125fc0737054d96bd293cf8ebe89660be009a
+SHA1: 1d9715069f52d53736aa549526bc9dc33544539e
+MD5sum: bfd04fba326fce9b5f9ce40d5bc78e59
 Description: KERNOVA Window Tools for KWin
  Arrange selected windows with two presets, eight reusable layout templates
  and one-step undo. Enable the extension in Plasma's KWin Scripts settings.
