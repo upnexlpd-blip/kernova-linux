@@ -2,8 +2,8 @@ Origin: KERNOVA
 Label: KERNOVA
 Suite: kernova-trixie
 Codename: kernova-trixie
-Date: Sun, 29 Nov 2026 23:23:19 UTC
-Valid-Until: Sun, 13 Dec 2026 23:23:19 UTC
+Date: Mon, 30 Nov 2026 17:10:31 UTC
+Valid-Until: Mon, 14 Dec 2026 17:10:31 UTC
 Architectures: amd64
 Components: main
 NotAutomatic: yes
