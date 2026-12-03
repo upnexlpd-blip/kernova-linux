@@ -2,33 +2,33 @@ Origin: KERNOVA
 Label: KERNOVA
 Suite: kernova-trixie
 Codename: kernova-trixie
-Date: Mon, 30 Nov 2026 18:36:50 UTC
-Valid-Until: Mon, 14 Dec 2026 18:36:50 UTC
+Date: Thu, 03 Dec 2026 15:47:19 UTC
+Valid-Until: Thu, 17 Dec 2026 15:47:19 UTC
 Architectures: amd64
 Components: main
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
 MD5Sum:
- 9cf7d6094dc24118f20514aa40b89bb3 7861 main/binary-amd64/Packages
- e7327a5d46c6a0003f2269fe407579bd 3059 main/binary-amd64/Packages.gz
- f2a5e970347fe45f14e79e7413ff56dc 1071 main/dep11/Components-amd64.yml
- d0ad7369fc3b9c58c3026d50ea86b26c 603 main/dep11/Components-amd64.yml.gz
- 04170158dd555c281ef9e71f698e84ad 10240 main/dep11/icons-64x64.tar
- e493dca2fcfcb5fc518c70c425fac842 2500 main/dep11/icons-64x64.tar.gz
+ 810112b00808259d344a904cb334314f 9996 main/binary-amd64/Packages
+ fa7c0db6c7359c3496410d7a84fafe89 3596 main/binary-amd64/Packages.gz
+ 713aae42d62806500505018f7d26c057 2118 main/dep11/Components-amd64.yml
+ 5ca5061b747d5e7d2006842d646dd5bf 825 main/dep11/Components-amd64.yml.gz
+ 81a2c660ef19481c94e4985a302e65d9 10240 main/dep11/icons-64x64.tar
+ d8aec05116feed9aff18b169c2842cdb 2539 main/dep11/icons-64x64.tar.gz
  207d1866914fe8a16082034ce9407dce 135 main/binary-amd64/Release
 SHA1:
- de1aaa7f0e0fe91dca5bfef3a0b97d4828d6674c 7861 main/binary-amd64/Packages
- e9497a82bd997f11d2f1f79862c439743f9aa54a 3059 main/binary-amd64/Packages.gz
- 065689d80a53e83468bb18765520e42f8e15bdbb 1071 main/dep11/Components-amd64.yml
- 33ed7360c54c1cc8a2ac6f25b522728c19b70c57 603 main/dep11/Components-amd64.yml.gz
- cc9ab62c2e0ac5551689bae9d14c3b7c77ef873c 10240 main/dep11/icons-64x64.tar
- 449b02ae6ddb76f0d8cc206b52baf0cc82ad135d 2500 main/dep11/icons-64x64.tar.gz
+ 8731684591866105abd352565d0888ec6764ea58 9996 main/binary-amd64/Packages
+ 669fda2188d44b78abbab1083326b9158e6b93a6 3596 main/binary-amd64/Packages.gz
+ 608b59de3b6e2acab45cc8d41ddfd41b0df2f5df 2118 main/dep11/Components-amd64.yml
+ d5f032bbd9bb1148d9acb2a2d08d9ebde9a216e2 825 main/dep11/Components-amd64.yml.gz
+ cb00a31c246c5a95c3eac2f16c7f991eb87005b3 10240 main/dep11/icons-64x64.tar
+ bb9cf2ad62e4f253816e7075eec3dbc5e2819ea7 2539 main/dep11/icons-64x64.tar.gz
  88136ecd0c1a15b9a5d5b624b05ba07a1a56f80e 135 main/binary-amd64/Release
 SHA256:
- 202aa155cd02d2b4ebdcbd468ed809f8777c611bf431fcab61f061b1d4e334f6 7861 main/binary-amd64/Packages
- 4d38e2db000620e80b81752f4fa91aba77f378a10c5e903c69adc7895c091548 3059 main/binary-amd64/Packages.gz
- f8bc5271a04e8cf793217ca5a6281c7bbd9107caeb120239707d04de8dd2d21b 1071 main/dep11/Components-amd64.yml
- e7516a2bcf1d5acd8c40535b9bf6a12557b4382e86bb265c6c5f9f09b69de4ab 603 main/dep11/Components-amd64.yml.gz
- 2dca73e49e60e2af07ff5ef948aaa33f1aea6cfb934d1ebcee395605b738644e 10240 main/dep11/icons-64x64.tar
- 301cc93d06ee1c5e1e220123001f35fbb95f42b11833738f5467422d1fcf23e7 2500 main/dep11/icons-64x64.tar.gz
+ 67ab71827b513944d2360652648ba515434189f95826eb536d7cf1e3f7d32997 9996 main/binary-amd64/Packages
+ 43400c37b1351b27a9972361d66f9837c6f88d74c4f801414b4e2f2f64f2e03b 3596 main/binary-amd64/Packages.gz
+ f13a1c3c4065e8887a0e105dd7dd700bbd5312291f53459c045bab371629e8a8 2118 main/dep11/Components-amd64.yml
+ 9d4c42feadcacaae63726f3d1c34a5a6f3c36408545575a91e53cfc91f7efb48 825 main/dep11/Components-amd64.yml.gz
+ 3bb7a4ff7e1ead8232a2cef20543fb7617784d8dd2bc5f65eb51336ed4105114 10240 main/dep11/icons-64x64.tar
+ f1a6944c71d8765842e5b45fe58d946ccc239396629373402cd07d48361dae9a 2539 main/dep11/icons-64x64.tar.gz
  3742d242491e71a4f0bb8990026380f7370137922e09a6a846909a818d2879e4 135 main/binary-amd64/Release
