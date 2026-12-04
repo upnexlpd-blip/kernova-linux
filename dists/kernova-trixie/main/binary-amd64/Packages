@@ -53,48 +53,48 @@ Description: KERNOVA web browser
  New Tab backgrounds.
 
 Package: kernova-chromium
-Version: 158.0.8127.107-6
+Version: 158.0.8127.107-7
 Architecture: amd64
 Maintainer: KERNOVA OS contributors <maintainers@kernova.invalid>
-Depends: kernova-chromium-common (= 158.0.8127.107-6), kernova-chromium-binary (= 158.0.8127.107-6), xz-utils, libasound2t64, libatk-bridge2.0-0t64, libc6, libcairo2, libcups2t64, libdbus-1-3, libdrm2, libexpat1, libgbm1, libglib2.0-0t64, libgtk-3-0t64, libnspr4, libnss3, libpango-1.0-0, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2, libxshmfence1, xdg-utils
-Breaks: kernova-chromium-common (<< 158.0.8127.107-6), kernova-chromium-binary (<< 158.0.8127.107-6)
-Replaces: kernova-chromium-common (<< 158.0.8127.107-6), kernova-chromium-binary (<< 158.0.8127.107-6)
+Depends: kernova-chromium-common (= 158.0.8127.107-7), kernova-chromium-binary (= 158.0.8127.107-7), xz-utils, libasound2t64, libatk-bridge2.0-0t64, libc6, libcairo2, libcups2t64, libdbus-1-3, libdrm2, libexpat1, libgbm1, libglib2.0-0t64, libgtk-3-0t64, libnspr4, libnss3, libpango-1.0-0, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2, libxshmfence1, xdg-utils
+Breaks: kernova-chromium-common (<< 158.0.8127.107-7), kernova-chromium-binary (<< 158.0.8127.107-7)
+Replaces: kernova-chromium-common (<< 158.0.8127.107-7), kernova-chromium-binary (<< 158.0.8127.107-7)
 Priority: optional
 Section: web
-Filename: pool/main/k/kernova-chromium/kernova-chromium_158.0.8127.107-6_amd64.deb
-Size: 64450752
-SHA256: 243be80d1750a43a1eabf54ff39751c33486de1ef8267c42fb01d19c55e4d913
-SHA1: 88eb9d011597c4a5ee3400d8d63afe0ac4708c22
-MD5sum: b040c9e192f3288a98af6da1f09c0c2d
+Filename: pool/main/k/kernova-chromium/kernova-chromium_158.0.8127.107-7_amd64.deb
+Size: 64460992
+SHA256: 8698fe6e1d874ab0f87b1497913d7dda18a40e0cbe76f697e3fcc9a84400ac52
+SHA1: 9edd771404cf9a7de2b4cc684e811e387a4d6405
+MD5sum: c222526310c8a3253ad1e2aa2a7e0cc4
 Description: KERNOVA Browser built directly from Chromium
  Chromium desktop browser with KERNOVA backgrounds and a local Ollama sidebar.
 
 Package: kernova-chromium-binary
-Version: 158.0.8127.107-6
-Replaces: kernova-chromium (<= 158.0.8127.107-6)
+Version: 158.0.8127.107-7
+Replaces: kernova-chromium (<= 158.0.8127.107-7)
 Architecture: amd64
 Maintainer: KERNOVA OS contributors <maintainers@kernova.invalid>
 Priority: optional
 Section: web
-Filename: pool/main/k/kernova-chromium-binary/kernova-chromium-binary_158.0.8127.107-6_amd64.deb
-Size: 64399552
-SHA256: 294ab9d1054f5403565c696838527ec1e2b524d289f36ad5327b33a91a473c90
-SHA1: 8aa6197d3015b3c3fdcc3cd074ad51002d993766
-MD5sum: 97f3aabc04685094a05221a13c5cb53b
+Filename: pool/main/k/kernova-chromium-binary/kernova-chromium-binary_158.0.8127.107-7_amd64.deb
+Size: 64409792
+SHA256: 1dafe7a39127b4f14aa9d3606eb45fce7ed551fa43966b51b93879dbe86a5231
+SHA1: 7e6108f2ae3967ed235ef794e339b5874bc7c7f9
+MD5sum: c1639d1c2add6d2cfd44b9a608279518
 Description: Compressed executable data for KERNOVA Browser (Chromium)
 
 Package: kernova-chromium-common
-Version: 158.0.8127.107-6
-Replaces: kernova-chromium (<= 158.0.8127.107-6)
+Version: 158.0.8127.107-7
+Replaces: kernova-chromium (<= 158.0.8127.107-7)
 Architecture: amd64
 Maintainer: KERNOVA OS contributors <maintainers@kernova.invalid>
 Priority: optional
 Section: web
-Filename: pool/main/k/kernova-chromium-common/kernova-chromium-common_158.0.8127.107-6_amd64.deb
-Size: 44497760
-SHA256: d915a950392d7957004416af84569f32242d66fc80191584e1a463fc0d419436
-SHA1: d13237e2915588870bf54fdf3a3ed6c94c1fd595
-MD5sum: b46f0ed0cf0ab1709f2683fd347f89a6
+Filename: pool/main/k/kernova-chromium-common/kernova-chromium-common_158.0.8127.107-7_amd64.deb
+Size: 44481132
+SHA256: 30753c8b5ee37d8a90ca36685a4441b5d05c7608995c4715f2ffc9215cee7a2c
+SHA1: e74779efca90de875ab3448c2100a72a63746be2
+MD5sum: 9fbb3f29435a1a44a50a8433c6fbff87
 Description: Runtime libraries and resources for KERNOVA Browser (Chromium)
 
 Package: kernova-default-settings

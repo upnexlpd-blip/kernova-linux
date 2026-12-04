@@ -86,6 +86,6 @@ Launchable:
   desktop-id:
     - kernova-chromium.desktop
 Releases:
-  - version: '158.0.8127.107-6'
-    date: '2026-12-03'
+  - version: '158.0.8127.107-7'
+    date: '2026-12-04'
     type: development
