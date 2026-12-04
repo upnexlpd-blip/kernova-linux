@@ -5,31 +5,31 @@ Origin: KERNOVA
 Label: KERNOVA
 Suite: kernova-trixie
 Codename: kernova-trixie
-Date: Thu, 03 Dec 2026 20:22:52 UTC
-Valid-Until: Thu, 17 Dec 2026 20:22:52 UTC
+Date: Fri, 04 Dec 2026 01:21:04 UTC
+Valid-Until: Fri, 18 Dec 2026 01:21:04 UTC
 Architectures: amd64
 Components: main
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
 MD5Sum:
- 6c435c8838fe0bdd797d3f036949b7ad 10200 main/binary-amd64/Packages
- 6ab438b67d957eee5e0d52cce629297c 3610 main/binary-amd64/Packages.gz
+ ab7c74ccd769817a71c68fdd614a25c2 10255 main/binary-amd64/Packages
+ 76b712e9f7990def2f18ed4f8cd9112c 3612 main/binary-amd64/Packages.gz
  127618d78b3df16bb90611e71cb41704 2338 main/dep11/Components-amd64.yml
  df8905fafd4b2da2e386a19bd664e45a 933 main/dep11/Components-amd64.yml.gz
  81a2c660ef19481c94e4985a302e65d9 10240 main/dep11/icons-64x64.tar
  d8aec05116feed9aff18b169c2842cdb 2539 main/dep11/icons-64x64.tar.gz
  207d1866914fe8a16082034ce9407dce 135 main/binary-amd64/Release
 SHA1:
- a036bf1019a15d0371794cc274a2c0feee13084f 10200 main/binary-amd64/Packages
- cbca1503af187338d223a54abb9fb00aa539ced8 3610 main/binary-amd64/Packages.gz
+ 5d8e4d03deffef7c35fc57ef9208966154d24874 10255 main/binary-amd64/Packages
+ 9e45afe1bfe7af835332fce7f91f0769ade2bd37 3612 main/binary-amd64/Packages.gz
  50da97550355d94e9e55db7f70f10e2fbf57b0e4 2338 main/dep11/Components-amd64.yml
  70c59102048baa253229bc7f765ddc2548536f82 933 main/dep11/Components-amd64.yml.gz
  cb00a31c246c5a95c3eac2f16c7f991eb87005b3 10240 main/dep11/icons-64x64.tar
  bb9cf2ad62e4f253816e7075eec3dbc5e2819ea7 2539 main/dep11/icons-64x64.tar.gz
  88136ecd0c1a15b9a5d5b624b05ba07a1a56f80e 135 main/binary-amd64/Release
 SHA256:
- d75b0fd4cc63ccc23629149747945c6cc37d77d9dd7bf369c5242c63f4c97a31 10200 main/binary-amd64/Packages
- 1cfd4233ab02ed25d6a1485f529df44433af447cdfb42468764a1642a1de5bf4 3610 main/binary-amd64/Packages.gz
+ 2533b6774c5dfb27b0405c7bd2b4b55a6568c31606486a08bc93f6b8c85b7615 10255 main/binary-amd64/Packages
+ fd12dd0ffa8f0d969de2e27fc5673c24bcb3b4aeaaa5d6563167d3cfed503001 3612 main/binary-amd64/Packages.gz
  c2a8a1944b0d3f52b161f1cfb5096fb10d3809392fa76b5542d2ecb3174003a9 2338 main/dep11/Components-amd64.yml
  61eb5956f2853c9ca4b6af0ec936f1a1f42b09e1325615a9db7c587b14261547 933 main/dep11/Components-amd64.yml.gz
  3bb7a4ff7e1ead8232a2cef20543fb7617784d8dd2bc5f65eb51336ed4105114 10240 main/dep11/icons-64x64.tar
@@ -37,8 +37,8 @@ SHA256:
  3742d242491e71a4f0bb8990026380f7370137922e09a6a846909a818d2879e4 135 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRpaKljYA07pJJoppCIqvLhmyko0gUCaxHPnQAKCRCIqvLhmyko
-0nUtAP9ccqbOJeVrHhzCcHdfeHiH7F0YP7zsrFJVczn3WNpL2gD/QyF+ZMkozawa
-4ZslrNyAQs4hqn844HICLBKC+WAPEgU=
-=hBi3
+iHUEARYKAB0WIQRpaKljYA07pJJoppCIqvLhmyko0gUCaxIVgAAKCRCIqvLhmyko
+0jnjAQDh8T4eL8vdr/eKKdinpikeyR/IKiMuTXhgVVTuVguXEQD/c8xgow/0qriK
+G0BYnYBnp+xwjQ26/CAuovWFrPeSdQg=
+=Cpb4
 -----END PGP SIGNATURE-----
