@@ -5,8 +5,8 @@ Origin: KERNOVA
 Label: KERNOVA
 Suite: kernova-trixie
 Codename: kernova-trixie
-Date: Fri, 04 Dec 2026 18:11:51 UTC
-Valid-Until: Fri, 18 Dec 2026 18:11:51 UTC
+Date: Mon, 07 Dec 2026 17:18:08 UTC
+Valid-Until: Mon, 21 Dec 2026 17:18:08 UTC
 Architectures: amd64
 Components: main
 NotAutomatic: yes
@@ -37,8 +37,8 @@ SHA256:
  3742d242491e71a4f0bb8990026380f7370137922e09a6a846909a818d2879e4 135 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRpaKljYA07pJJoppCIqvLhmyko0gUCaxMCZwAKCRCIqvLhmyko
-0jZ7AQCgtb5Z+HFiOgOAjdC7bRSQDnyugim34QEBz5FC2N0/pQEA469cQF5/U4Vd
-vCTNMFzDzcMAgvrRAHBTJ4Dkq5Zw6Qw=
-=nJ7F
+iHUEARYKAB0WIQRpaKljYA07pJJoppCIqvLhmyko0gUCaxbqUAAKCRCIqvLhmyko
+0lp0AQD6hjy5UaO+RwbLFJ9M6KTc0Im92vIr4AjEPkTfFUZwGQD/QmbFm+oW9bvB
+nyv1gyyhryjPeamS8E3nzCkB0e+T2wY=
+=i2Ad
 -----END PGP SIGNATURE-----
